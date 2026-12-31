@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping cart | ShopNest</title>
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body data-page="cart">
+  <header class="wrap" id="header"></header>
+  <main class="wrap">
+    <a class="back" href="/#catalogue">← &nbsp; Continue shopping</a>
+    <h1>Shopping cart</h1>
+    <div id="cart-page" class="checkout">
+      <section id="cart-items" aria-label="Items in your cart"></section>
+      <aside id="summary" class="panel">
+        <h2>Order summary</h2>
+        <p class="pair">Subtotal <span id="subtotal"></span></p>
+        <p class="pair">Delivery <span>Free</span></p>
+        <p class="pair total">Total <strong id="total"></strong></p>
+        <a hidden class="button wide" id="signin" href="/login.html?next=cart">Sign in to checkout →</a>
+        <form id="order-form" method="post" hidden>
+          <h3>Delivery details</h3>
+          <label>Address and city
+            <textarea name="address" minlength="8" maxlength="250" rows="3" required
+              autocomplete="street-address" placeholder="12 Demo Road, Mumbai"></textarea>
+          </label>
+          <label>PIN code
+            <input name="pin" autocomplete="postal-code" inputmode="numeric" type="text"
+              pattern="[1-9][0-9]{5}" maxlength="6" placeholder="400001" required>
+          </label>
+          <p class="hint">Cash on delivery · Demo only. Use a sample address. No payment or shipment will be made.</p>
+          <p class="error" role="alert"></p>
+          <button class="button wide">Place order →</button>
+        </form>
+      </aside>
+    </div>
+  </main>
+  <footer class="wrap"><b>ShopNest</b><span>Demo store · No real purchases</span></footer>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

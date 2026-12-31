@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | ShopNest</title>
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body data-page="login">
+  <header class="wrap" id="header"></header>
+  <main class="wrap">
+    <section class="auth panel">
+      <h1>Welcome back</h1>
+      <p class="muted" id="intro">Sign in to see your orders and check out.</p>
+      <form id="auth-form" method="post">
+        <label>Email address
+          <input name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+        </label>
+        <label>Password
+          <input name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+        </label>
+        <p class="error" role="alert"></p>
+        <button class="button wide">Sign in →</button>
+      </form>
+      <p class="switch">New here? <a id="switch" href="/register.html">Create an account</a></p>
+    </section>
+  </main>
+  <footer class="wrap"><b>ShopNest</b><span>Demo store · No real purchases</span></footer>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

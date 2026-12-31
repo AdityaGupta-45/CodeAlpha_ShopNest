@@ -1,0 +1,23 @@
+{
+  "name": "codealpha_shopnest",
+  "version": "1.0.0",
+  "description": "Simple e-commerce store with Express and SQLite",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true
+}

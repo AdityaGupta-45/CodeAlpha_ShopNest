@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech store | ShopNest</title>
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body data-page="index">
+  <header class="wrap" id="header"></header>
+  <main class="wrap">
+    <section id="feature" class="hero" aria-label="Featured products"></section>
+    <section id="catalogue" aria-labelledby="catalogue-title">
+      <div class="catalogue-top">
+        <div class="catalogue-heading" aria-live="polite">
+          <h2 id="catalogue-title">Shop all</h2>
+          <span id="product-count"></span>
+        </div>
+        <div id="filters" aria-label="Product categories" role="group"></div>
+        <label class="sort">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M7 20V4M2 9l5-5 5 5M17 4v16m-5-5 5 5 5-5"/>
+          </svg>
+          <select aria-label="Sort products" id="sort">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name: A–Z</option>
+          </select>
+        </label>
+      </div>
+      <div id="results" aria-live="polite"></div>
+      <div id="products" class="grid"></div>
+    </section>
+  </main>
+  <footer class="wrap"><b>ShopNest</b><span>Demo store · No real purchases</span></footer>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
